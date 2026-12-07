@@ -1,0 +1,6 @@
+{
+  "name": "LongTail Fund",
+  "description": "Multi-agent crypto hedge fund and backtester powered by CoinGecko Pro market & Solana on-chain data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
